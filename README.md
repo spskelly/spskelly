@@ -32,7 +32,7 @@ My work spans five recurring areas, all shaped by the same habit: keep determini
 ## Recently active
 
 <!-- recent:start -->
-- [TALON](https://shawnskelly.com/projects/talon/), active Nov 2026
+- [TALON](https://shawnskelly.com/projects/talon/), active Dec 2026
 - [Fieldstation](https://shawnskelly.com/projects/fieldstation/), active Nov 2026
 - [Blue Ridge Skyline](https://shawnskelly.com/projects/dark-sky/), active Oct 2026
 - [GOES-19 Ground Station](https://shawnskelly.com/projects/satellite/), active Oct 2026
